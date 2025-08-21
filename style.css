@@ -1,0 +1,443 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.logo-text{
+    font-size: xx-large;
+    font-weight: 500;
+    text-shadow: 0px 1px 1px black;
+
+}
+.logo-style > a > span {
+font-size: 36px;
+color: yellow;
+font-weight:700;
+letter-spacing:  0;
+text-shadow: 500px 200px 600px 500px;
+}
+.nav-margin{
+    padding-left: 100px;
+    padding-right: 100px;
+    
+}
+.pages-links{
+ margin-left: 40px;
+
+}
+.nav-link{
+    font-size:1rem;
+    font-weight: 700;
+    color: black;
+}
+.link-border:hover {
+   border: 1px solid orange;
+   border-radius: 3px;
+   background-color: orange;
+   
+}
+.search-button ,.search-button:hover{
+    background-color: orange;
+    color: white;
+    border-color: orange;
+}
+/* {
+
+    background-color: orange;
+    color: white;
+    border-color: orange;
+} */
+ #bannerimage {
+  width: 100%;
+  background-image: url(./assets/banner.jpg);
+  height: 600px;
+  background-size: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: 0px;
+  
+}
+
+ .h1 > h3 {
+   padding-top: 200px;
+    /* position: absolute; */
+    /* top:35%; */
+    /* right:555px; */
+    text-align: center;
+   font-size: 2rem;
+    color: white;
+    font-weight: 600;
+    font-family: sans-serif;
+     
+ 
+ }
+ .main-heading{
+    color: white;
+    font-size: 70px;
+     text-shadow: 0px 1px 1px black;
+      font-weight: 700;
+      text-align: center;
+/* 
+      top: 0px;
+      position: absolute; */
+ }
+ .main-heading > span{
+    color: orange;
+ }
+.header-pera ,.centerbutton{
+    color: white;
+    font-size: 15px;
+    text-shadow: 0px 1px 1px black;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 50px;
+       /* position: absolute;
+    top:60%;
+    right:475px; */
+}
+#Buttonmain{
+    /* top: 70%;
+     right: 630px; */
+    justify-self: center;
+    border: 1px solid white;
+    color: black;
+    border-radius: 5px;
+    background-color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: flex;
+   margin-bottom: 100px;
+    
+}
+#Buttonmain:hover{
+    background-color: orange;
+    color: white;
+    border-color: orange;
+}
+.card-form{
+    /* position: absolute; */
+   display: flex;
+   top: 400px;
+      justify-content: center;
+      background-color: whitesmoke;
+    
+   
+}
+.card-set{
+     border: none;
+    background-color: whitesmoke;
+    width: 100%;
+     /* top: 10px; */
+     /* left: 50%px; */
+    height: 650px;
+    align-items: center;
+    /* margin: 0 60px;
+     */
+}
+.terveler-img{
+    margin: 10px 20px 0 80px;
+    width: 544px;
+height: 363px;
+    
+}
+		
+.formside{
+    width: 450px;
+     margin:  0px 80px 0 20px;
+    }
+
+.bookh1{
+    /* margin-left: 50%; */
+    text-align: center;
+   margin-top: 20px;
+    padding: 10px;
+     font-size: 2.5rem;   
+    text-shadow: 0px 1px 1px black;
+    font-weight: 700;
+    margin-bottom: 30px;
+    font-family: sans-serif;
+    
+}
+.bookh1 > span {
+color: orange;
+}
+.form-control{
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px ;
+    font-size: 13px;
+    width: 500px;
+    outline: none;
+    box-shadow:  0px 5px 5px -6px black;;
+}
+#massage{
+     height: 150px;
+}
+/* .box{
+    height: 1000px;
+    border: 1px solid black;
+    margin-top: 15000px;
+} */
+.Booknow{
+    border: 1px solid orange;
+    border-radius: 0px;
+    padding: 10px;
+    background-color: orange;
+    width: 150px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.Package-section-box{
+    border-radius: 1px solid black;
+    background-color: white;
+    height: 1200px;
+    
+}
+.Package-section{
+    align-items: center;
+    margin: 0px 130px;
+}
+.card-style{
+    height: 450px;
+    justify-content: center;
+    
+    
+
+}
+.card-style > .card-body > h5{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.star-group > span{
+    color: orange;
+}
+.booknow{
+    background-color: orange;
+    border-color: orange;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+}
+/* .Packageh1{
+    text-align: center;
+    color:black;
+    padding: 30px;
+} */
+ /* margin-left: 50%; */
+  .Packageh1{
+    text-align: center;
+    /* margin-top: -0px; */
+     font-size: 2.5rem;   
+    text-shadow: 0px 1px 1px black;
+    font-weight: 700;
+    margin-bottom: 30px;
+   padding-top: 30px;
+   font-family: sans-serif;
+}
+.Packageh1 > span {
+color: orange;
+}
+.service-section{
+    background-color: whitesmoke;
+   /* border: 1px solid black; */
+   height: 900px;
+}
+.service-card-row{
+   display: flex;
+   justify-self: center;
+   margin: 30px;
+}
+
+.service-card-style{
+   
+   
+  height: 270px;
+  
+}
+.iconio{
+    font-size:6rem;
+    align-self: center;
+    padding: 10px;
+    color: orange;
+}
+.card-texx{
+    padding: 10px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 1rem;
+    color: black;
+    justify-self: center;
+}
+.card-texx> h5{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: black;
+}   
+.image-section {
+    width: 100%;
+    background-color:white;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+   
+}
+.grid-img{
+ display: flex;
+height: 230px;
+/* margin-top: 50px; */
+}
+.view-image{
+    height: 230px;
+    border-radius: 10px;
+
+}
+.image-section2{
+    width: 100%;
+    background-color:white;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    margin-top: 3100px;
+    border: 2px solid white; 
+    /* padding-top: 50px; */
+    /* justify-self: center;
+     */
+    
+}
+
+
+.image2h1{
+  justify-self: center;
+    /* margin-top: -0px; */
+      font-size: 2.5rem;   
+    text-shadow: 0px 1px 1px black;
+    font-weight: 700;
+    text-align: center;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   font-family: sans-serif;
+}
+.image2h1 > span {
+color: orange;
+}
+.About-section{
+     /* display: flex; */
+   top: 400px;
+      /* justify-content: center; */
+      background-color: white;
+}
+.About-set{
+    border: none;
+    background-color:white;
+    width: 100%;
+    display: flex;
+    height: 650px;
+    /* align-items: center; */
+    padding-left: 100px;
+   /* justify-content: center; */
+    margin-top: 50px;
+    /* margin-bottom: 50px; */
+}
+.About-side{
+       width: 450px;
+     margin:  0px 80px 0 0px;
+ 
+}
+.h2title{
+   font-size: 1.75rem;
+   font-weight: 600;
+   font-family: sans-serif;
+
+
+}
+/* .About-body{
+    display: flex;
+} */
+.card-text{
+  justify-self: center;
+  font-weight: 500;
+   
+}
+.Read-More{
+    padding-top: 40px;
+    /* height: 50px; */
+}
+.Read-More >a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 7px 15px;
+    border-radius: 8px;
+    border: 1px solid black;
+    background-color: orange;
+   
+}
+.About-img {
+     margin: 10px 20px 0 50px;
+    width: 550px;
+height:250px;
+}
+.About-img >img{
+    /* margin: 10px 20px 0 80px; */
+     width: 600px;
+height: 300px;
+border-radius: 10px;
+}
+.footer{
+      text-align: center;
+       font-family: sans-serif;
+       color: black;
+}
+.footer > h2{
+  
+    
+    font-size: 3rem;
+    font-weight: 700;
+   
+}
+.footer >h2 >span{
+    color: orange;
+}
+.intro ,.footer-text,.media-icons{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    /* font-size: larger;
+     */
+}
+.media-icons > a{
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+    font-size: 30px;
+    border: 1px solid black ;
+    background-color: black ;
+    padding: 2px 10px;
+    border-radius: 5px;
+}
+#myname{
+    text-align: center;
+    background-color: orange;
+    color: white;
+    border: 2px solid black;
+    padding: 20px;  
+    text-shadow: 0px 1px 1px black;
+    /* text-decoration-thickness: 2px; */
+}
+
+/* .width-img{
+   
+    /* width: 400px; */
+   
+ 
+/* .gallery-img{
+    margin: 50px;
+} */
+/* .Package-section-box2{
+    top: 900px;
+} */
+
+/* .card-style >img{
+    width: 350px;
+    margin-left: 50px;
+} */
